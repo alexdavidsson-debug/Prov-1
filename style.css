@@ -1,0 +1,60 @@
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 600px;
+    justify-self: center;
+    margin: 10px;
+}
+
+
+nav{
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    justify-content: center;
+    margin: 10px;
+    gap: 20px;
+}
+
+body{
+    background-color: lightblue;
+    margin: 0;
+}
+main{
+display: flex;
+flex-direction:row;
+margin:0;
+align-content: space-between;
+
+
+}
+
+article{
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footertext{
+
+    
+}
+
+.fotboll{
+    width: 85px;
+}
+
+
+
+.lag{
+    width: 160px;
+}
+
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:0px;
+}
